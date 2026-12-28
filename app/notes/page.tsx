@@ -40,5 +40,4 @@ const Notes = async ({
   )
 }
 
-
 export default Notes
